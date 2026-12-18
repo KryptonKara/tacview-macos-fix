@@ -1,0 +1,25 @@
+--- excerpt: WGL context creation (trace-cross-wgl-failure) ---
+109628.782:08a8:08ac:trace:wgl:opengl_drawable_create created 0xc0122/0x7fd862475790/0x7fd862476ec0 (format 89)
+109628.782:08a8:08ac:trace:wgl:get_window_unused_drawable hwnd 0xc0122, drawable 0xc0122/0x7fd862475790/0x7fd862476ec0 (format 89)
+109628.782:08a8:08ac:trace:wgl:opengl_drawable_add_ref 0xc0122/0x7fd862475790/0x7fd862476ec0 (format 89) increasing refcount to 2
+109628.782:08a8:08ac:trace:wgl:opengl_drawable_add_ref 0xc0122/0x7fd862475790/0x7fd862476ec0 (format 89) increasing refcount to 3
+109628.782:08a8:08ac:trace:wgl:opengl_drawable_release 0xc0122/0x7fd862475790/0x7fd862476ec0 (format 89) decreasing refcount to 2
+109628.783:08a8:08ac:trace:opengl:wglCreateContextAttribsARB hDC 0000000012010224, hShareContext 0000000000000000, attribList 0000000005F969C0
+109628.783:08a8:08ac:trace:wgl:win32u_wgl_context_reset context 0x7fd862726a10, hdc 0x12010224, share 0x0, attribs 0x5f969c0
+109628.783:08a8:08ac:trace:wgl:macdrv_context_create format 89, share_context 0x0, attrib_list 0x5f969c0
+109628.783:08a8:08ac:trace:wgl:macdrv_context_create                            Attrib 0x2091: 1 / 0x0001
+109628.783:08a8:08ac:trace:wgl:macdrv_context_create                            Attrib 0x2092: 5 / 0x0005
+109628.783:08a8:08ac:trace:wgl:macdrv_context_create                            Attrib 0x31b3: 1 / 0x0001
+109628.783:08a8:08ac:warn:wgl:macdrv_context_create Unknown attribute                            Attrib 0x31b3: 1 / 0x0001.
+109628.783:08a8:08ac:warn:wgl:win32u_wgl_context_reset Failed to create driver context for context 0x7fd862726a10
+109628.783:08a8:08ac:trace:opengl:wglChoosePixelFormat 0000000012010224 000000000010B720: size 40 version 1 flags 549 type 0 color 32 0,0,0,0 accum 0 depth 24 stencil 8 aux 0
+109628.783:08a8:08ac:trace:opengl:wglDescribePixelFormat hdc 0000000012010224, index 0, size 0, ppfd 0000000000000000
+
+--- excerpt: earlier internal probe context for extension query (lines 9452-9458) ---
+109628.778:08a8:08ac:trace:opengl:wglCreateContext hDc 000000001701022E
+109628.778:08a8:08ac:trace:wgl:win32u_wgl_context_reset context 0x7fd8929c8e50, hdc 0x1701022e, share 0x0, attribs 0x0
+109628.778:08a8:08ac:trace:wgl:macdrv_context_create format 17, share_context 0x0, attrib_list 0x0
+109628.778:08a8:08ac:trace:wgl:get_pixel_format Returning format 17
+109628.778:08a8:08ac:trace:wgl:create_context created context 0x7fd8929c8f90/0x7fd8929d0920/0x7fd8940d2000
+109628.778:08a8:08ac:trace:wgl:win32u_wgl_context_reset reset context 0x7fd8929c8e50, format 17 for driver context 0x7fd8929c8f90
+109628.778:08a8:08ac:trace:opengl:wglMakeCurrent hDc 000000001701022E, newContext 0000000000011000

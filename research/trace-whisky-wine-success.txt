@@ -1,0 +1,26 @@
+2026-12-18T01:50:46.795Z NFO OpenGL vendor: Apple
+2026-12-18T01:50:46.795Z NFO OpenGL renderer: Apple M5 Pro
+2026-12-18T01:50:46.795Z NFO OpenGL version: 2.1 Metal - 91.7
+2026-12-18T01:50:46.995Z NFO Loaded Lua add-on [Advanced Options 1.9.5] from [Z:\Users\<user>\Library\Application Support\CrossOver\Bottles\Steam\drive_c\Program Files (x86)\Steam\steamapps\common\Tacview\AddOns/advanced-options/main.lua]
+2026-12-18T01:50:47.255Z DBG Loaded [Tacview-20261217-221205-NuclearOption-Escalation Co-op as BDF.tmp.acmi] text acmi file in 0.03 seconds
+2026-12-18T01:50:47.256Z NFO Loaded 1,091,704 bytes of data split between (6,489+7,898) records used by 2,337 complex objects (81%) and (0+0) records used by 0 simple objects (0%)
+2026-12-18T01:50:47.256Z NFO Optimization pass has safely removed 10,022 redundant records (42% of loaded data) in 0.00 seconds.
+2026-12-18T01:50:47.256Z DBG Switching to tarrain layer set [Real World]
+2026-12-18T01:50:47.263Z DBG Loaded 3D model [commercial_3d.obj] made of 144+0=144 vertices and 48 faces. Width=32.75m Height=40.27m Length=96.21m
+2026-12-18T01:50:47.264Z DBG Loaded 3D model [pylon1.obj] made of 981+0=981 vertices and 327 faces. Width=34.28m Height=61.34m Length=13.09m
+2026-12-18T01:50:47.266Z DBG Loaded 3D model [shelter1.obj] made of 3750+0=3750 vertices and 1250 faces. Width=33.24m Height=10.83m Length=34.20m
+2026-12-18T01:50:47.286Z DBG Loaded 3D model [HLT-FC.obj] made of 11898+0=11898 vertices and 3966 faces. Width=5.65m Height=6.20m Length=10.63m
+2026-12-18T01:50:47.288Z NFO Advanced Options: Showing map 'NuclearOption.Terrain1' and hiding others.
+
+--- heartland ---
+2026-12-18T01:52:16.459Z NFO OpenGL vendor: Apple
+2026-12-18T01:52:16.459Z NFO OpenGL renderer: Apple M5 Pro
+2026-12-18T01:52:16.459Z NFO OpenGL version: 2.1 Metal - 91.7
+2026-12-18T01:52:16.802Z DBG Loaded [Tacview-20261217-215038-NuclearOption-Free Flight - Heartland.tmp.acmi] text acmi file in 0.01 seconds
+2026-12-18T01:52:16.803Z NFO Loaded 639,910 bytes of data split between (3,291+5,800) records used by 1,405 complex objects (80%) and (0+0) records used by 0 simple objects (0%)
+2026-12-18T01:52:16.803Z NFO Optimization pass has safely removed 3,169 redundant records (26% of loaded data) in 0.00 seconds.
+2026-12-18T01:52:16.803Z DBG Switching to tarrain layer set [Real World]
+2026-12-18T01:52:16.835Z DBG Loaded 3D model [commercial_3e.obj] made of 144+0=144 vertices and 48 faces. Width=32.75m Height=38.54m Length=66.68m
+2026-12-18T01:52:16.835Z DBG Loaded 3D model [highrise_3d.obj] made of 204+0=204 vertices and 68 faces. Width=35.62m Height=300.00m Length=52.29m
+2026-12-18T01:52:16.845Z DBG Loaded 3D model [factory_large.obj] made of 9144+0=9144 vertices and 3048 faces. Width=257.10m Height=47.19m Length=136.89m
+2026-12-18T01:52:16.864Z NFO Advanced Options: Showing map 'NuclearOption.Terrain1' and hiding others.

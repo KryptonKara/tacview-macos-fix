@@ -1,0 +1,10 @@
+31:2026-12-18T01:46:35.546Z NFO Loaded module [Debug v1.4.2]
+181:2026-12-18T01:46:36.839Z WRN Unsupported WGL extension: WGL_ARB_context_flush_control
+2026-12-18T01:46:37.371Z DBG Loaded [flight-01.txt.acmi] text acmi file in 0.00 seconds
+2026-12-18T01:46:37.372Z NFO Loaded 89,371 bytes of data split between (0+0) records used by 0 complex objects (0%) and (2,759+13) records used by 3 simple objects (99%)
+2026-12-18T01:46:37.372Z DBG Switching to tarrain layer set [Real World]
+2026-12-18T01:46:37.374Z DBG Loaded 3D model [Core.Waypoint.obj] made of 18+0=18 vertices and 6 faces. Width=0.50m Height=1.00m Length=0.50m
+2026-12-18T01:46:37.385Z DBG Loaded 3D model [FixedWing.F-4.obj] made of 9276+0=9276 vertices and 3092 faces. Width=12.68m Height=4.33m Length=21.07m
+2026-12-18T01:46:37.374Z DBG Loaded 3D model [Core.Waypoint.obj] made of 18+0=18 vertices and 6 faces. Width=0.50m Height=1.00m Length=0.50m
+2026-12-18T01:46:37.385Z DBG Loaded 3D model [FixedWing.F-4.obj] made of 9276+0=9276 vertices and 3092 faces. Width=12.68m Height=4.33m Length=21.07m
+2026-12-18T01:47:38.031Z DBG End of auto-update daemon.

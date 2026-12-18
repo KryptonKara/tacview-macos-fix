@@ -1,0 +1,55 @@
+2026-12-18T01:40:06.304Z NFO [C:\users\crossover\AppData\Local\Temp\Tacview\Tacview-Trace-20261218T014006304Z.log]
+2026-12-18T01:40:06.306Z NFO Tacview 1.9.6.200 Demo (21 days left) 64-bit
+2026-12-18T01:40:06.306Z NFO Built on Nov  2 2026 11:28:01
+2026-12-18T01:40:06.306Z NFO Copyright (c) 2006-2026 Raia Software Inc. All rights reserved.
+2026-12-18T01:40:06.306Z NFO Operating system: Microsoft Windows 10.0.22000 (64-bit) 
+2026-12-18T01:40:06.306Z NFO Hardware threads: 15
+2026-12-18T01:40:06.306Z NFO Total physical memory: 24.0 GiB
+2026-12-18T01:40:06.306Z NFO Launched as administrator [crossover]
+2026-12-18T01:40:06.306Z NFO Parent process: [C:\Program Files (x86)\Steam\steam.exe]
+2026-12-18T01:40:06.306Z NFO Executable path: [C:\Program Files (x86)\Steam\steamapps\common\Tacview\Tacview64.exe]
+2026-12-18T01:40:06.306Z NFO Command-line option: [-steam:true]
+2026-12-18T01:40:06.306Z NFO Running as the Steam edition.
+2026-12-18T01:40:07.886Z NFO Loaded DLL add-on [XLSX Event Log 1.9.4.200] from [C:\Program Files (x86)\Steam\steamapps\common\Tacview\AddOns\XLSXEventLog\XLSXEventLog.x64.dll]
+2026-12-18T01:40:07.928Z WRN Unsupported WGL extension: WGL_ARB_context_flush_control
+2026-12-18T01:41:39.964Z WRN Attempt to remove an undeclared object id=[432] @ line=[16699] / time=[17252.26]
+2026-12-18T01:41:39.964Z WRN Line(16699): -432
+2026-12-18T01:41:39.965Z WRN Attempt to remove an undeclared object id=[433] @ line=[17431] / time=[17252.81]
+2026-12-18T01:41:39.965Z WRN Line(17431): -433
+2026-12-18T01:41:39.965Z DBG Loaded [Tacview-20261217-221205-NuclearOption-Escalation Co-op as BDF.tmp.acmi] text acmi file in 0.03 seconds
+2026-12-18T01:41:39.967Z NFO Loaded 1,077,256 bytes of data split between (6,231+7,898) records used by 2,337 complex objects (80%) and (0+0) records used by 0 simple objects (0%)
+2026-12-18T01:41:39.967Z NFO Optimization pass has safely removed 10,280 redundant records (43% of loaded data) in 0.00 seconds.
+2026-12-18T01:41:39.967Z DBG Switching to tarrain layer set [Real World]
+2026-12-18T01:41:39.969Z DBG Loaded 3D model [commercial_3d.obj] made of 144+0=144 vertices and 48 faces. Width=32.75m Height=40.27m Length=96.21m
+2026-12-18T01:41:39.973Z DBG Loaded 3D model [VehicleDepot1.obj] made of 5040+0=5040 vertices and 1680 faces. Width=67.34m Height=32.00m Length=83.86m
+2026-12-18T01:41:39.974Z NFO Advanced Options: Showing map 'NuclearOption.Terrain1' and hiding others.
+2026-12-18T01:41:39.993Z DBG Loaded 3D model [HLT-R.obj] made of 11715+0=11715 vertices and 3905 faces. Width=3.55m Height=4.16m Length=10.29m
+2026-12-18T01:41:39.997Z DBG Loaded 3D model [pilotDismounted.obj] made of 5016+0=5016 vertices and 1672 faces. Width=0.92m Height=2.04m Length=1.15m
+2026-12-18T01:41:40.035Z DBG Loaded 3D model [QuadVTOL1.obj] made of 11952+0=11952 vertices and 3984 faces. Width=31.07m Height=8.30m Length=29.67m
+2026-12-18T01:41:40.994Z DBG Loaded 3D model [gabionWall_20x3x3.obj] made of 10440+0=10440 vertices and 3480 faces. Width=3.10m Height=3.28m Length=20.12m
+2026-12-18T01:41:40.994Z ERR 3D model [Hulldown1.obj] not found. Make sure the case is correct and it is stored the proper folder.
+2026-12-18T01:41:40.994Z ERR 3D model [Hulldown2.obj] not found. Make sure the case is correct and it is stored the proper folder.
+2026-12-18T01:41:40.995Z DBG Loaded 3D model [Platform_small.obj] made of 894+0=894 vertices and 298 faces. Width=50.00m Height=50.91m Length=50.00m
+2026-12-18T01:41:41.112Z DBG Loaded 3D model [residential_1b.obj] made of 540+0=540 vertices and 180 faces. Width=62.14m Height=56.77m Length=88.55m
+2026-12-18T01:41:49.231Z DBG End of Terrain Tile Loader daemon.
+2026-12-18T01:41:49.262Z NFO Unloaded Lua add-on [advanced-options]
+2026-12-18T01:41:49.263Z NFO Unloaded Lua add-on [carrier-landing-pattern]
+2026-12-18T01:41:49.264Z NFO Unloaded DLL add-on [Database Builder 1.8.5.201]
+2026-12-18T01:41:49.265Z NFO Unloaded Lua add-on [display-weather]
+2026-12-18T01:41:49.265Z NFO Unloaded Lua add-on [IL2-name-corrector]
+2026-12-18T01:41:49.266Z NFO Unloaded DLL add-on [Rangefinder 1.8.5.201]
+2026-12-18T01:41:49.266Z NFO Unloaded DLL add-on [Static Object Injector 1.8.5.201]
+2026-12-18T01:41:49.267Z NFO Unloaded Lua add-on [strict-csv-importer]
+2026-12-18T01:41:49.267Z NFO Unloaded Lua add-on [terrain-downloader]
+2026-12-18T01:41:49.267Z NFO Unloaded Lua add-on [touchdown-velocity]
+2026-12-18T01:41:49.267Z NFO Unloaded DLL add-on [Track Injector 1.9.5.110]
+2026-12-18T01:41:49.267Z NFO Unloaded Lua add-on [turn-rate]
+2026-12-18T01:41:49.268Z NFO Unloaded DLL add-on [XLSX Event Log 1.9.4.200]
+2026-12-18T01:41:49.273Z DBG End of Terrain Tile Loader module.
+2026-12-18T01:41:49.273Z DBG End of Online Debriefing daemon.
+2026-12-18T01:41:49.274Z DBG End of Online Debriefing module.
+2026-12-18T01:41:49.274Z DBG End of Event Log daemon.
+2026-12-18T01:41:49.274Z DBG End of Event Log module.
+2026-12-18T01:41:49.278Z DBG End of 3D Mesh Library deamon.
+2026-12-18T01:41:49.278Z DBG End of 3D Mesh Library module.
+2026-12-18T01:41:49.278Z NFO End of log.

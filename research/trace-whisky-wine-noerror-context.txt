@@ -1,0 +1,6 @@
+--- Whisky Wine 11.23 accepts NO_ERROR and creates a real context (excerpt from +wgl log) ---
+0024:trace:wgl:macdrv_context_create attrs {format 89 major -1 minor -1 flags 0 profile 0x2 no_error 1}, share 0x7f79778c5e00
+0024:trace:wgl:get_pixel_format Returning format 89
+0024:trace:wgl:macdrv_context_create created context 0x7f7980058c00/0x7f7955ab8350/0x7f79800b3600
+0024:trace:wgl:win32u_context_create created context 0x7f7980058c00 with attrs {format 89 major -1 minor -1 flags 0 profile 0x2 no_error 1}
+0024:trace:wgl:opengl_context_init context 0x7f7980058c00 attrs {format 89 major 2 minor 1 flags 0 profile 0x2 no_error 1} version 2.1 Metal - 91.7

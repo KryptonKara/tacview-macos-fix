@@ -1,0 +1,48 @@
+Test machine (2026-12-18, Asia/Shanghai)
+========================================
+
+== macOS ==
+ProductName:    macOS
+ProductVersion: 27.2.1
+BuildVersion:   26B131
+uname -m:       arm64
+Chip:           Apple M5 Pro
+Memory:         24 GiB (reported in Tacview trace)
+Hardware threads: 15 (reported in Tacview trace)
+
+== CrossOver (failed path) ==
+App:            /Applications/CrossOver.app
+Public Version: 26.3.0
+Product Version: 26.3.0.39832
+Bottle:         Steam
+Launch:         Steam -> Tacview (AppID 1174860)
+Executable:     C:\Program Files (x86)\Steam\steamapps\common\Tacview\Tacview64.exe
+Arguments:      -steam:true
+Parent:         C:\Program Files (x86)\Steam\steam.exe
+
+== Tacview ==
+Version:        1.9.6.200 Demo (21 days left) 64-bit
+Built:          Nov  2 2026 11:28:01
+Editor:         Copyright (c) 2006-2026 Raia Software Inc.
+Edition:        Steam edition
+User locale:    zh-CN
+Trace file:     C:\users\crossover\AppData\Local\Temp\Tacview\
+                Tacview-Trace-20261218T014006304Z.log
+
+== Wine used by the workaround (successful path) ==
+Source:         frankea/Whisky release v4.9.0-beta.1 -> Libraries.tar.gz
+Engine label:   Wine Libraries v4.9.0-beta.1
+Wine version:   wine-11.23 (x86_64, running under Rosetta 2)
+Archive SHA-256: bf9808ec714ee516a0265dd5cf9f82a39291ca246b331e5ad39022e20c97e4ec
+Archive size:   482,478,933 bytes
+Bundled mono:   wine-mono 11.3.0
+Prefix:         fresh WINEPREFIX, not shared with CrossOver / Whisky bottles
+OpenGL seen by Tacview:
+                vendor   Apple
+                renderer Apple M5 Pro
+                version  2.1 Metal - 91.7
+
+== CrossOver winemac binary (not modified) ==
+Path: /Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-unix/winemac.so
+Size: 467,456 bytes, 2026-07-15
+The CrossOver bundle was NOT modified during diagnosis.
